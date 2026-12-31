@@ -2,6 +2,10 @@
 
 [Back to the docs](README.md)
 
+## 3.14.6 - December 31, 2026
+
+- Added a Ko-fi link to `/help` for anyone who’d like to support SCC. It’s optional, and every feature stays free.
+
 ## 3.14.5 - December 31, 2026
 
 - Fixed **Refinery methods** failing whenever you picked or typed a method.

@@ -42,6 +42,10 @@ Use `/help` for guidance, `/help` → **Feedback → Suggest an idea** for ideas
 
 You can also [open a GitHub issue](https://github.com/AlphaTheWalf/StarCitizenCompanion-Docs/issues/new/choose). For private account or data questions, or a security concern, contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com). Please keep private details out of public issues.
 
-SCC 3.14.5 · Updated December 31, 2026
+## Support SCC
+
+SCC is free to use. If it’s useful to you and you’d like to help me keep it running, you can [support it on Ko-fi](https://ko-fi.com/alphathewalf). It’s completely optional and doesn’t unlock anything.
+
+SCC 3.14.6 · Updated December 31, 2026
 
 SCC is a community project and is not affiliated with Cloud Imperium Games or Roberts Space Industries.
