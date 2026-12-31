@@ -2,7 +2,7 @@
 
 I'm **AlphaTheWalf**, and I run SCC. It helps you find a crew, plan a trade run, or check a ship without leaving Discord. You can also organise community activities, share materials, and plan crafting.
 
-**Run `/start` for a short introduction, or `/menu` to browse.** Each topic has one header; its tools are inside the GUI. Choose your language, price preferences and reply visibility in `/settings`. Ship, commodity and trade headers still accept quick lookup options.
+**Run `/start` for a short introduction, `/find` to search by name, or `/menu` to browse.** Each topic has one header; its tools are inside the GUI. Choose your language, price preferences and reply visibility in `/settings`. Ship, commodity and trade headers still accept quick lookup options.
 
 [Invite SCC to your server](https://discord.com/oauth2/authorize?client_id=1335286329931595776)
 
@@ -22,6 +22,7 @@ I'm **AlphaTheWalf**, and I run SCC. It helps you find a crew, plan a trade run,
 
 ## What can SCC do?
 
+- **Find:** search items, recipes, ships, places and missions from one place.
 - **Ops & community:** plan a session, pick roles, claim jobs, set up weekly activities, request rescue and escort, or share notes and debriefs.
 - **Trade:** find routes for your budget and cargo space, calculate a run, or filter reports by system, age and container size.
 - **Commodities:** check buy and sell prices, keep raw ore separate from refined cargo, or switch to mining and refining information.
@@ -41,6 +42,6 @@ Use `/help` for guidance, `/help` → **Feedback → Suggest an idea** for ideas
 
 You can also [open a GitHub issue](https://github.com/AlphaTheWalf/StarCitizenCompanion-Docs/issues/new/choose). For private account or data questions, or a security concern, contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com). Please keep private details out of public issues.
 
-SCC 3.11.0 · Updated November 19, 2026
+SCC 3.14.1 · Updated December 31, 2026
 
 SCC is a community project and is not affiliated with Cloud Imperium Games or Roberts Space Industries.

@@ -2,7 +2,7 @@
 
 [Back to the docs](README.md)
 
-SCC 3.7.0 has **13 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
+SCC 3.14.1 has **14 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
 
 ## Headers
 
@@ -10,12 +10,13 @@ SCC 3.7.0 has **13 callable headers**. Individual actions appear inside the GUIs
 | --- | --- |
 | `/start` | Introduction and examples |
 | `/menu` | Main menu |
+| `/find` | One search for items, ships, recipes, places and missions |
 | `/ship` | Ship information and tools |
 | `/commodity` | Material information and buy/sell views |
 | `/cargo` | Same tools and options as `/commodity` |
 | `/trade` | Trade routes and calculations |
 | `/mining` | Mining, refining, refinery jobs and salvage |
-| `/craft` | Items, recipes and inventory |
+| `/craft` | Recipes, materials and inventory |
 | `/ops` | Activities and community tools |
 | `/reference` | Locations, missions and public profiles |
 | `/settings` | Personal preferences and identity |
@@ -28,9 +29,9 @@ All header inputs are optional. Leave them empty to browse the GUI, or use a sho
 
 | Example | Opens |
 | --- | --- |
+| `/find name:Karna Rifle` | Item, ship, recipe, place or mission |
 | `/ship name:Reclaimer` | Ship details |
 | `/craft blueprint:Karna Rifle` | Blueprint and ingredients |
-| `/craft item:Iron` | Item or material, shops and sources |
 | `/commodity name:Iron view:sell` | Buyers for your Iron |
 | `/cargo name:Gold view:buy` | Gold sellers you can buy from |
 | `/mining resource:Iron` | Resource reports and commodity views |
@@ -45,7 +46,7 @@ All header inputs are optional. Leave them empty to browse the GUI, or use a sho
 | `/ops activity:123` | Saved activity in this server |
 | `/help topic:crafting` | Crafting guide |
 
-Names offer autocomplete where available. Activity input also suggests titles, and stores the selected activity ID. Choose one Crafting or Reference lookup per invocation; Mining accepts a laser and modifier together for a loadout check.
+Names offer autocomplete where available. Activity input also suggests titles, and stores the selected activity ID. Choose one Reference lookup per invocation; Mining accepts a laser and modifier together for a loadout check.
 
 `/commodity` and `/cargo` share `name` and `view` options. Views are `overview`, `buy`, `sell`, `mining`, `refinery` and `trade`. Selecting only a view opens a name prompt that keeps that choice. Commodity results include an **Open UEX** link button.
 
@@ -168,13 +169,22 @@ The tables below name the sections and actions inside each header. These are GUI
 | **Sell salvage materials** | Find cached sale routes for RMC or Construction Materials | Material (required) |
 | **Plan salvage trips** | Estimate salvage cargo trips and show current material sale options | Ship (required); Material (required); Target scu (required) |
 
+## /find
+
+`/find` searches names across items, commodities, recipes, ships, places and missions. Pick a suggestion or enter an exact name to open it directly; otherwise choose from the list of matches. Run it without a name for the **Search everything**, **Search items** and **Item shops** buttons.
+
+### Items
+
+| Action | What it does | Details |
+| --- | --- | --- |
+| **Search items** | Explore an item, its ingredients, shops and sources, or open the menu | Query (optional) |
+
 ## /craft
 
 ### Items & recipes
 
 | Action | What it does | Details |
 | --- | --- | --- |
-| **Search items** | Explore an item, its ingredients, shops and sources, or open the menu | Query (optional) |
 | **Look up a blueprint** | Look up a crafting blueprint, ingredients, time, and unlock status | Query (required) |
 | **Source ingredients** | Turn blueprint ingredients into mining, gathering, and sale-location guidance | Query (required); Quantity (optional) |
 | **Plan materials** | Compare a blueprint's requirements with this server's shared inventory | Query (required); Quantity (optional) |
@@ -322,4 +332,4 @@ The tables below name the sections and actions inside each header. These are GUI
 | --- | --- | --- |
 | **Privacy information** | See exactly what SCC stores, excludes, and keeps server-isolated | No details needed |
 
-Ship comparisons, dealerships, cargo and fuel remain in `/ship`. Route calculators and filters remain in `/trade`. The **Item shops** button is in `/craft`. Recipe ingredients and commodity results still link to their related views and UEX marketplace browsing.
+Ship comparisons, dealerships, cargo and fuel remain in `/ship`. Route calculators and filters remain in `/trade`. The **Item shops** button is in `/find`. Recipe ingredients and commodity results still link to their related views and UEX marketplace browsing.

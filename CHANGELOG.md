@@ -2,6 +2,38 @@
 
 [Back to the docs](README.md)
 
+## 3.14.1 — December 31, 2026
+
+- Fixed RSI status updates getting stuck in a retry loop when SCC loses access to a channel. SCC now skips that change and tries again at the next one, so updates resume once access is restored.
+- Added `/find` to the examples in `/start` and the new-server welcome card.
+
+## 3.14.0 — December 30, 2026
+
+- Added `/find`, one search for items, commodities, recipes, ships, places and missions. Suggestions appear as you type and say what each match is. An exact name opens its result directly; anything else gives you a list to pick from, and close spellings are suggested when nothing matches.
+- Moved item search out of `/craft`. The `item` option is gone, and **Search items** and **Item shops** are now in `/find`. `/craft` keeps blueprints, planning and inventory, with **Plan materials** as a quick button.
+- `/find` matches names, not categories, so searching “quantum drive” won’t list every quantum drive yet.
+
+## 3.13.0 — November 23, 2026
+
+- `/start` now offers the **Post RSI status updates here** button too, so servers that already had SCC can switch on official outage and recovery updates. Only members with **Manage Server** see it, in a channel where SCC can post and the updates aren’t already on.
+
+## 3.12.1 — November 23, 2026
+
+- Corrected the replies to the new status button. They now give the real menu path: `/server` → **Service alerts → Subscribe to RSI status** or **Stop status notifications**.
+
+## 3.12.0 — November 23, 2026
+
+- Added an optional **Post RSI status updates here** button to the welcome card. Someone with **Manage Server** can press it to get official RSI outages and recoveries in that channel. Nothing is switched on until then.
+- The card, button and replies are available in French, German and Russian. I wrote these translations without a native speaker checking them, so please tell me if anything reads oddly.
+
+## 3.11.2 — November 21, 2026
+
+- Fixed the health check change from 3.11.1, which didn’t fully work on the live site.
+
+## 3.11.1 — November 21, 2026
+
+- Reduced what my private dashboard’s public address shows to people who aren’t signed in. Nothing changes in Discord.
+
 ## 3.11.0 — November 19, 2026
 
 - Added anonymous counters of which menu buttons, forms and sections get used, so I can see which features people use and which to improve or retire. They store only the day, the server ID, the internal name of the control, the Discord language and a count. They never store who pressed something, what was typed or chosen, or message contents.

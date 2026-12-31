@@ -32,7 +32,7 @@ Controls stay active for four hours, and results remain after they expire or SCC
 
 ## Can SCC find a player selling an item?
 
-Yes. Look up a weapon or material with `/craft` → **Items & recipes → Search items**, or explore an ingredient from a recipe. Open **UEX marketplace** to search sellers or buyers and filter by price, quality, location, currency, and unit. Open the listing on UEX to contact the trader. Listings may be cached for five minutes, and reported stock and prices can change.
+Yes. Look up a weapon or material with `/find`, or explore an ingredient from a recipe. Open **UEX marketplace** to search sellers or buyers and filter by price, quality, location, currency, and unit. Open the listing on UEX to contact the trader. Listings may be cached for five minutes, and reported stock and prices can change.
 
 ## Why are old menus still in the channel?
 
@@ -60,4 +60,4 @@ Use `/settings` → **Identity → Unlink Citizen iD** to remove the saved accou
 
 ## Where did the cargo and other shortcuts go?
 
-Open `/ship` for cargo capacity, container compatibility, ship comparisons, dealerships and fuel. `/commodity` brings materials, buy/sell prices and mining views together. `/trade` holds route planning, calculations and filters. I kept the underlying tools and moved their entry points into these folders.
+Open `/ship` for cargo capacity, container compatibility, ship comparisons, dealerships and fuel. `/commodity` brings materials, buy/sell prices and mining views together. `/trade` holds route planning, calculations and filters. Item search and item shops are in `/find`. I kept the underlying tools and moved their entry points into these folders.

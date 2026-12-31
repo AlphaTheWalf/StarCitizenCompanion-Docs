@@ -12,11 +12,12 @@ Run `/start` for an introduction and examples, or `/menu` to open SCC’s folder
 
 | Header | What you can do |
 | --- | --- |
+| `/find` | Items, shops, recipes, ships, places and missions by name |
 | `/ship` | Ship details, editions, comparisons, dealerships, cargo and fuel |
 | `/commodity` or `/cargo` | Buy/sell locations, materials, mining and refining views |
 | `/trade` | Routes, budgets, calculations and report filters |
 | `/mining` | Mining equipment, trip plans, refining, refinery jobs and salvage |
-| `/craft` | Items, recipes, ingredients, blueprint ownership and inventory |
+| `/craft` | Recipes, ingredients, blueprint ownership and inventory |
 | `/ops` | Activities, crew, jobs, weekly schedules, earnings, rescue, notes and debriefs |
 | `/reference` | Locations, missions, public citizen/org profiles and starmap |
 | `/settings` | Your preferences, language and Citizen iD connection |
@@ -27,7 +28,7 @@ Choose a section, then an action. Simple searches ask for a name and open the re
 
 ## Jump straight to a result
 
-If you know what you want, add an optional input: `/craft blueprint:Karna Rifle`, `/craft item:Iron`, `/mining resource:Iron`, `/reference location:Area18`, or `/ops activity:123`. Names offer matching suggestions where available. `/help topic:crafting` opens that guide.
+If you know what you want, add an optional input: `/find name:Karna Rifle`, `/craft blueprint:Karna Rifle`, `/mining resource:Iron`, `/reference location:Area18`, or `/ops activity:123`. Names offer matching suggestions where available. `/help topic:crafting` opens that guide.
 
 Use `/commodity name:Iron view:sell` to find buyers for your cargo, or `/cargo name:Gold view:buy` to find sellers. `/cargo` shares the same tools as `/commodity`. Other commodity views include mining, refining and trade routes. Results keep their navigation controls and have an **Open UEX** button.
 
@@ -35,7 +36,9 @@ Leave a header’s inputs empty whenever you want its GUI instead. The [command 
 
 ## Items, recipes, and source links
 
-Open `/craft` → **Items & recipes → Search items** and enter `Karna Rifle`, or choose **Look up a blueprint** in **Items & recipes**. The **Item shops** button looks up NPC shop offers.
+Not sure where something is? Try `/find name:Karna Rifle`. Suggestions say whether each match is an item, ship, place or mission, and a partial name such as `karna` gives you a list to pick from. Run `/find` on its own for **Search everything**, **Search items** and **Item shops**, which looks up NPC shop offers.
+
+For a recipe, open `/craft` → **Items & recipes → Look up a blueprint**.
 When viewing a recipe:
 
 - Select an ingredient under **Explore an ingredient or related result** to look it up in SCC. Use **Back** to return. A commodity ingredient opens its buy/sell and mining views, with **Back to recipe** to return.
