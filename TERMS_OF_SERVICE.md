@@ -29,7 +29,7 @@ The Bot retrieves data from third-party sources (including UEX’s APIs). While 
 
 ## 5. Limitation of Liability and Disclaimers
 
-**No warranties:** The Bot is provided on an “as is” and “as available” basis, without any warranties—express or implied—including, but not limited to, warranties of merchantability or fitness for a particular purpose.
+**No warranties:** The Bot is provided on an “as is” and “as available” basis, without any warranties, express or implied, including, but not limited to, warranties of merchantability or fitness for a particular purpose.
 
 **Limitation of liability:** In no event shall I be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or in connection with your use of the Bot.
 

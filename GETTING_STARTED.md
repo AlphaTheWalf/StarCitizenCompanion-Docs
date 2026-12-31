@@ -62,7 +62,7 @@ Ship comparisons and details label crew figures by source. Wiki game data and RS
 
 Weapon and material results can suggest UEX player sellers. Open **UEX marketplace** to browse **Find sellers** or **Find buyers**. You can filter by price, quality, and location.
 
-Select the currency and unit before comparing prices. SCU, cSCU, boxes, and individual items are listed separately; SCC doesn't convert between them. Quality uses UEX's 0–1000 scale. Listings with unknown quality are excluded when you set a minimum.
+Select the currency and unit before comparing prices. SCU, cSCU, boxes, and individual items are listed separately; SCC doesn't convert between them. Quality uses UEX's 0-1000 scale. Listings with unknown quality are excluded when you set a minimum.
 
 Player listings are separate from NPC shop prices. They refresh on demand and may be cached for up to five minutes. If UEX is unavailable, a recent cached listing may appear with a warning. Prices, stock, and availability come from traders and may have changed.
 
