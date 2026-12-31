@@ -2,7 +2,7 @@
 
 [Back to the docs](README.md)
 
-SCC 3.14.2 has **14 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
+SCC 3.14.3 has **14 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
 
 ## Headers
 
@@ -39,7 +39,7 @@ All header inputs are optional. Leave them empty to browse the GUI, or use a sho
 | `/mining modifier:Surge` | Modifier details |
 | `/mining laser:Lancet modifier:Surge` | Loadout check |
 | `/reference location:Area18` | Location or terminal |
-| `/reference mission:NAME` | Mission requirements and unlocks |
+| `/reference mission:NAME` | Mission pay, blueprint rewards and requirements |
 | `/reference citizen:HANDLE` | Public RSI profile |
 | `/reference organization:SID` | Public RSI organization |
 | `/reference system:Stanton` | Starmap system |
@@ -213,8 +213,8 @@ The tables below name the sections and actions inside each header. These are GUI
 
 | Action | What it does | Details |
 | --- | --- | --- |
-| **Find a mission** | Search current mission records by name and gameplay category | Category (required); Query (optional) |
-| **Reputation paths** | Show the prerequisites, reputation, systems, and rewards for one mission | Mission (required) |
+| **Find a mission** | Search missions by name, or browse by type, including missions that reward blueprints | Category (required); Query (optional) |
+| **Reputation paths** | Show the pay, blueprint rewards, reputation and requirements for one mission | Mission (required) |
 | **Mining missions** | Browse mission records related to mining, ore, and refinery gameplay | No details needed |
 
 ### Public profiles

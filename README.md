@@ -29,7 +29,7 @@ I'm **AlphaTheWalf**, and I run SCC. It helps you find a crew, plan a trade run,
 - **Ships:** browse by role or budget, compare variants, and find purchase and rental locations.
 - **Crafting:** look up recipes, explore ingredients, find UEX player sellers, and check what your group already has in stock.
 - **Mining:** look up resources and equipment, compare refining options, and plan a trip.
-- **Reference:** find locations, check mission requirements, or look up public RSI profiles.
+- **Reference:** find locations, check mission pay, blueprint rewards and requirements, or look up public RSI profiles.
 - **Settings:** choose your preferences or connect your verified RSI identity through Citizen iD.
 
 Results include source links where available, so you can check the information yourself. In-game prices use **aUEC**; real-money pledge prices are shown separately. Check the data's date and game version before planning a purchase or trade.
@@ -42,6 +42,6 @@ Use `/help` for guidance, `/help` → **Feedback → Suggest an idea** for ideas
 
 You can also [open a GitHub issue](https://github.com/AlphaTheWalf/StarCitizenCompanion-Docs/issues/new/choose). For private account or data questions, or a security concern, contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com). Please keep private details out of public issues.
 
-SCC 3.14.2 · Updated December 31, 2026
+SCC 3.14.3 · Updated December 31, 2026
 
 SCC is a community project and is not affiliated with Cloud Imperium Games or Roberts Space Industries.

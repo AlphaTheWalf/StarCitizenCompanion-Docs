@@ -2,6 +2,14 @@
 
 [Back to the docs](README.md)
 
+## 3.14.3 - December 31, 2026
+
+- Missions now show what they pay, the blueprints they can give you and the chance of getting one, what you need first, and any time limit or cooldown. Pick a blueprint from the list to open its recipe.
+- Fixed mission rewards showing raw IDs and links instead of a clean list, and pay not showing at all.
+- Recipes now list the missions that reward them together, and you can open those missions from the same list.
+- Added a **Blueprint rewards** filter to `/reference` → **Missions → Find a mission**. Browsing skips missions marked as unreleased.
+- Rewrote `/help` in all ten languages. It’s shorter and only mentions commands that exist now. I wrote the translations without a native speaker checking them, so please tell me through `/help` → **Feedback → Report a bug** if anything reads oddly.
+
 ## 3.14.2 - December 31, 2026
 
 - Replaced the long dashes in menus, help and lookups with colons, commas and plain hyphens, in every language. Nothing about how commands work has changed.

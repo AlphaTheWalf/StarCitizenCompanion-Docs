@@ -38,7 +38,7 @@ Leave a header’s inputs empty whenever you want its GUI instead. The [command 
 
 Not sure where something is? Try `/find name:Karna Rifle`. Suggestions say whether each match is an item, ship, place or mission, and a partial name such as `karna` gives you a list to pick from. Run `/find` on its own for **Search everything**, **Search items** and **Item shops**, which looks up NPC shop offers.
 
-For a recipe, open `/craft` → **Items & recipes → Look up a blueprint**.
+For a recipe, open `/craft` → **Items & recipes → Look up a blueprint**. It lists the missions that reward the blueprint. Open one to see its pay, the other blueprints it can give and what you need before you can take it.
 When viewing a recipe:
 
 - Select an ingredient under **Explore an ingredient or related result** to look it up in SCC. Use **Back** to return. A commodity ingredient opens its buy/sell and mining views, with **Back to recipe** to return.
