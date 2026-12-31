@@ -2,6 +2,13 @@
 
 [Back to the docs](README.md)
 
+## 3.14.4 - December 31, 2026
+
+- `/find` now suggests items, ships, places and missions as soon as you open it, before you type anything.
+- Fixed the first `/find` suggestions after a restart sometimes being too slow for Discord to show.
+- Removed placeholder names from the mission and mining suggestions, and repeated names from the mining laser list.
+- Missions and recipes that share a name now show what makes them different.
+
 ## 3.14.3 - December 31, 2026
 
 - Missions now show what they pay, the blueprints they can give you and the chance of getting one, what you need first, and any time limit or cooldown. Pick a blueprint from the list to open its recipe.
