@@ -2,6 +2,13 @@
 
 [Back to the docs](README.md)
 
+## 3.14.5 - December 31, 2026
+
+- Fixed **Refinery methods** failing whenever you picked or typed a method.
+- Fixed **Report incorrect game data**, which wasn’t saving reports. If you sent one before this update, I didn’t get it, so please send it again.
+- Mining suggestions no longer list armor, supplies and other things you can’t mine or harvest.
+- Fixed Simplified characters showing up in the Traditional Chinese text. A native speaker hasn’t checked it, so please tell me if anything reads oddly.
+
 ## 3.14.4 - December 31, 2026
 
 - `/find` now suggests items, ships, places and missions as soon as you open it, before you type anything.
