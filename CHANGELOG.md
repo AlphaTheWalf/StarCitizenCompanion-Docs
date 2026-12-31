@@ -2,6 +2,10 @@
 
 [Back to the docs](README.md)
 
+## 3.14.2 - December 31, 2026
+
+- Replaced the long dashes in menus, help and lookups with colons, commas and plain hyphens, in every language. Nothing about how commands work has changed.
+
 ## 3.14.1 - December 31, 2026
 
 - Fixed RSI status updates getting stuck in a retry loop when SCC loses access to a channel. SCC now skips that change and tries again at the next one, so updates resume once access is restored.
