@@ -2,6 +2,10 @@
 
 [Back to the docs](README.md)
 
+## 3.14.7 - January 1, 2027
+
+- The support link in `/help` now opens my tip jar on Fourthwall instead of Ko-fi. Tips are optional, and every feature stays free.
+
 ## 3.14.6 - December 31, 2026
 
 - Added a Ko-fi link to `/help` for anyone who’d like to support SCC. It’s optional, and every feature stays free.
