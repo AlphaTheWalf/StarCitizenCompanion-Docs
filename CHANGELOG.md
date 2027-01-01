@@ -2,6 +2,10 @@
 
 [Back to the docs](README.md)
 
+## 3.14.8 - January 1, 2027
+
+- The support link now says it came from SCC, so I can see how many visits come from here. It doesn’t include anything about who clicked it.
+
 ## 3.14.7 - January 1, 2027
 
 - The support link in `/help` now opens my tip jar on Fourthwall instead of Ko-fi. Tips are optional, and every feature stays free.

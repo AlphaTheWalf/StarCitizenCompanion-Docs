@@ -2,7 +2,7 @@
 
 [Back to the docs](README.md)
 
-SCC 3.14.7 has **14 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
+SCC 3.14.8 has **14 callable headers**. Individual actions appear inside the GUIs. I kept the existing tools and moved their entry points into folders.
 
 ## Headers
 
